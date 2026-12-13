@@ -88,7 +88,7 @@ This preloaded data are labels that would be declared in LC-3 assembly's `.FILL`
 #### Machine Instructions
 The PC begins with a value of x3000, which is the address of the first instruction to be executed. Register **R4** is reserved for the *Data Pointer*, **R6** for the *Stack Pointer*, and **R7** for the return address during subroutine calls.
 
-The following table lists the details of each instruction in the order in which they are executed in the demonstration video.
+The following table lists the details of each instruction in the order it appears in instruction memory.
 
 <div class=imemTable>
     <table style="text-align: center;">
@@ -191,12 +191,12 @@ The following table lists the details of each instruction in the order in which 
         <tr>
             <td>x300E</td>
             <td>0E01</td>
-            <td>BRnzp Skipped</td>
-            <td>Unconditionally branches to address x3010, labeled as Skipped, bypassing the next instruction at address x300F.</td>
+            <td>BRnzp Skip</td>
+            <td>Unconditionally branches to address x3010, labeled as Skip, bypassing the next instruction at address x300F.</td>
         </tr>
         <tr>
-            <td>x300F</td>
-            <td>5020</td>
+            <td>x300F (Skipped)</td>
+            <td>5020 (Skipped)</td>
             <td>AND R0, R0, #0</td>
             <td>If this ends up executing, performs bitwise AND between R0 and 0, then stores result (x0000) back into R0. Causes NZP's N to be set.</td>
         </tr>
