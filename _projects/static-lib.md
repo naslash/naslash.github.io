@@ -1,6 +1,6 @@
 ---
 title: C++ Static Library for JUCE UI and Audio
-date: 2026-06-01
+date: 2026-07-01
 end_date: Present
 subtitle: GUI and Audio DSP
 image: /images/staticlib.jpeg
