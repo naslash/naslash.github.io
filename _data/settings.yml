@@ -1,26 +1,109 @@
-# Change 'comments' to true for Disqus comments
-disqus:
-  comments: false
-  disqus_shortname: 'millennial-3'
+#-------------------------------
+# Site Settings
+title: Portfolio
+description: Collection of software engineering projects and current undertakings
+color_scheme: auto
 
-# If you are not using Google Analytics, please change 'google-ID' to an empty string
-google-ID: ''
+#-------------------------------
+# Navigation Settings
+menu_settings:
+  menu_items:
+    - title: 'Home'
+      url: '/'
+    - title: 'About Me'
+      url: '/aboutme/'
+    - title: 'Projects'
+      url: '/projects/'
+    - title: 'Skills'
+      url: '/skills/'
+    # - title: 'Blog'
+    #   url: '/blog/'
 
-menu:
-- {name: 'Home', url: ''}
-- {name: 'About Me',  url: 'aboutme'}
-- {name: 'Skills & Experience', url: 'skills-experience'}
-- {name: 'Projects', url: 'projects'}
 
-# Available social icons are powered by Font Awesome, so you can use any icon that they offer
+# Call to action button
+cta_button:
+  enable: false
+  # cta_button_link: "/contact/"
+  # cta_button_text: Say Hello!
+
+
+#-------------------------------
+# Author Settings
+author:
+  author_intro: Adam Nasla
+  author_name: Adam Nasla
+  author_role: Software Engineer
+  author_avatar: /images/avatar.jpeg
+
+
+#-------------------------------
+# Sidebar Section Settings
+sidebar:
+  sidebar_title: Driven By <em>Passion,</em> Fueled By <em>Inspiration</em>
+  sidebar_description: <br><br><h4>Welcome to my portfolio!</h4>Here you can learn more about me and explore a collection of my projects spanning multiple domains of software development.
+
+
+# Social Links
 social:
-- {icon: 'envelope', link: 'mailto:adam.nasla@gmail.com'}
-- {icon: 'linkedin', link:   'https://www.linkedin.com/in/adam-nasla'}
-- {icon: 'github', link: 'https://github.com/naslash'}
+- {icon: "fa-brands fa-at", name: "Email", link: "mailto:adam.nasla@gmail.com"}
+- {icon: "fa-brands fa-linkedin", name: "LinkedIn", link: "https://www.linkedin.com/in/adam-nasla"}
+- {icon: "fa-brands fa-github", name: "Github", link: "https://github.com/naslash"}
 
-# Customize site text
-pagination:
-  next_page: 'Newer'
-  previous_page: 'Older'
+# Example of adding a new link to the footer - {icon: "fa-brands fa-pinterest", name: "Pinterest", link: "https://pinterest.com"}
+# Other icons can be found at https://fontawesome.com/icons
 
-post_date_prefix: 'Written on'
+
+#-------------------------------
+# Projects Settings
+projects:
+  enable: true
+  projects_title: Featured Projects
+  # projects_description:
+
+
+#-------------------------------
+# Testimonials Settings
+testimonials:
+  enable: false
+
+#-------------------------------
+# Blog Section Settings
+blog:
+  enable: false
+  # blog_title: Latest <em>Articles</em> & <em>Publications</em> # You can add an 'em' element to highlight text.
+  # blog_description: Discover the latest industry news, insights, and trends in a few clicks.
+
+
+#-------------------------------
+# Faq (Frequently asked questions) Settings
+faq:
+  enable: false
+
+#-------------------------------
+# Gallery Settings
+gallery:
+  enable: false
+
+#-------------------------------
+# Newsletter Settings
+mailchimp:
+  enable: false
+
+#-------------------------------
+# Contact Settings
+# contact:
+#   email: your@email.com # Add your form_id
+#   description: Baleon comes with a built-in contact form, that you can use with Formspree service to handle up to 50 submissions per month for free. You could also easily switch to another contact form service if you want. # Add a description of your form
+
+# NOTE
+# Baleon theme comes with a contact form built-in. You can use this form with Formspree (https://formspree.io/) service and get up to 50 submissions for free. Also, you can easily switch to another service if you want.
+
+
+#-------------------------------
+# Comment Section (Disqus)
+# disqus-identifier: anvod-studio-test # Add your shortname for Disqus Comment. For example anvodstudio-demo
+
+
+#-------------------------------
+# Google Analytics
+# google-analytics: # Add your GA Tracking Id
