@@ -106,4 +106,4 @@ mailchimp:
 
 #-------------------------------
 # Google Analytics
-# google-analytics: # Add your GA Tracking Id
+google-analytics: "GTM-TB824RR9"
