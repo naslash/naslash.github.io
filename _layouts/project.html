@@ -13,7 +13,7 @@ layout: default
           <p class="post-subtitle">{{ page.subtitle }}</p>
         {% endif %}
         <span>•</span>
-        <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date_to_string }}</time>
+        <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %Y" }}</time>
       </div>
     </div>
 
