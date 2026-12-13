@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About Me
-permalink: /aboutme
+permalink: /aboutme/
 image: '/images/aboutImage.jpeg'
 ---
 
