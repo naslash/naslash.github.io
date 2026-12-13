@@ -1,6 +1,6 @@
 ---
 title: 'Deep Learning: Mini GPT-Style Decoder-Only Transformer Model'
-date: 2026-05-01
+date: 2026-04-01
 subtitle: Machine Learning
 image: '/images/mini-gpt.jpg'
 image_link: https://unsplash.com/photos/a-computer-circuit-board-with-a-brain-on-it-_0iV9LmPDn0
