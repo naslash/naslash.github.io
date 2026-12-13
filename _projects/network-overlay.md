@@ -2,8 +2,7 @@
 title: TCP/IP Network Overlay in Java
 date: 2025-09-01
 subtitle: Networking
-image: '/images/overlay.jpg'
-image_link: https://unsplash.com/photos/blue-utp-cord-40XgDxBfYXM
+image: '/images/overlay.jpeg'
 ---
 
 

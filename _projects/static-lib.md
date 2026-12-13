@@ -3,8 +3,7 @@ title: C++ Static Library for JUCE UI and Audio
 date: 2026-06-01
 end_date: Present
 subtitle: GUI and Audio DSP
-image: /images/staticlib.jpg
-image_link: https://unsplash.com/photos/person-playing-the-audio-controller-OVEWbIgffDk
+image: /images/staticlib.jpeg
 ---
 
 I'm creating a static library specifically for developing audio applications in C++ using the JUCE framework. It is designed to speed up development by providing reusable UI components and audio DSP elements, particularly those that are commonly used across applications. This library is currently under development and, at this stage, primarily includes UI components.
