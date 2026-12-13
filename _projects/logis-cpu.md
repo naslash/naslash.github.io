@@ -33,7 +33,7 @@ I use the Logisim-Evolution application to build a 16-bit CPU from scratch using
 **Pipeline Buffer:** Separates two pipeline stages, allowing one instruction to progress through its processing stage while the next instruction is fetched from memory in a separate stage. This allows both stages to operate simultaneously without their signals interfering with one another. This subcircuit includes its own register and controls whether the next instruction needs to be stalled when additional time is required, such as when executing jump instructions.
 
 ## Demonstration Overview
-This overview describes how the circuit has been configured to showcase CPU simulation runs, with the goal of making it as easy as possible for viewers along. First, I will explain how the results of each instruction will be presented, followed by the data preloaded into data memory. Finally, I will outline the exact execution order of each instruction shown in the video demonstration and explain each expected result.
+This overview describes how the circuit has been configured to showcase CPU simulation runs, with the goal of making it as easy as possible for viewers to follow along. First, I will explain how the results of each instruction will be presented, followed by the data preloaded into data memory. Finally, I will outline the exact execution order of each instruction shown in the video demonstration and explain each expected result.
 
 #### Value Indicators
 The following image shows where the main focus of the video demonstration will be:
