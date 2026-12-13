@@ -1,6 +1,6 @@
 ---
 title: 'Machine Learning: Predicting Fantasy Points Using Polynomial Regression'
-date: 2026-03-01
+date: 2025-11-01
 subtitle: Machine Learning
 image: '/images/polyregC.jpeg'
 ---
