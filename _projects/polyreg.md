@@ -30,11 +30,6 @@ The table below displays the initial *RMSE* values for each polynomial degree. T
   </table>
 </div>
 
-.table1 th:nth-child(3),
-.table1 td:nth-child(3) {
-    border-left: 2px solid #555;
-}
-
 Before concluding that a polynomial degree of 2 provides the best performance, I verified the result using Scikit-learn's `cross_val_score` function. Since the previous results indicate that overfitting begins at degree 3, and because higher polynomial degrees require significantly longer execution times, *cross-validation* was performed only on degrees 2, 3, and 4. This provides a more reliable estimate of the optimal polynomial degree while keeping the test data completely unseen until the final evaluation.
 
 <div class="table2">

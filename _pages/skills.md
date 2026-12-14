@@ -14,7 +14,7 @@ JUCE, Hadoop/MapReduce, Apache Spark, NumPy, PyTorch, JUnit
 Git, GCC, GDB, Make, Gradle, Postman, MySQL, Xcode, Visual Studio, Spyder, STM32CubeIDE, ARM GNU Toolchain
 
 #### Embedded Systems and Firmware
-ARM Cortex-M, STM32 Nucleo, Bare-Metal Programming, Memory-Mapped I/O, Interrupt Handling, Peripheral Programming (GPIO, UART, SPI, I2C), Linker Scripts and Startup Code
+ARM Cortex-M, STM32 Nucleo, Bare-Metal Programming, Memory-Mapped I/O, Interrupt Handling, Linker Scripts and Startup Code, Peripheral Programming (GPIO, UART, SPI, I2C)
 
 #### Networking and Protocols
 TCP/IP, Socket Programming, Client-Server Architecture, Peer-to-Peer (P2P) Networking
