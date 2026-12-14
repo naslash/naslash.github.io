@@ -9,12 +9,12 @@ image_link: https://unsplash.com/photos/a-computer-circuit-board-with-a-brain-on
 In this project, I trained a small GPT-style decoder-only Transformer language model with PyTorch (using CUDA) to generate short children’s stories.
 
 ## About the data
-I used the TinyStories dataset (Eldan & Li, 2023), a synthetic dataset of children’s short stories written at a child's reading level. This dataset was chosen because to its simpler vocabulary, grammar, and cause-effect relationships make it well suited for training a small language model.
+I used the TinyStories dataset (Eldan & Li, 2023), a synthetic dataset of children’s short stories written at a child's reading level. This dataset was chosen because its simpler vocabulary, grammar, and cause-effect relationships make it well suited for training a small language model.
 
 Due to hardware constraints, I trained the model using only the first 50,000 stories from the dataset. While this limited the model's performance, it was sufficient for the model to generate short stories with reasonable coherence given the limited training data and small model size.
 
 ## Model description
-A small GPT-style decoder-only Transformer language model is trained from scratch to generate children's short stories with as much coherence as possible given the available hardware. The model uses word-level tokenization for next-token prediction, where each token represents a complete word. I implemented a custom PyTorch `Dataset` class that tokenizes each story before supplying the resulting tokens to the model through PyTorch's `DataLoader`.
+A small GPT-style decoder-only Transformer language model is trained from scratch to generate children's short stories with as much coherence as possible given the available hardware. The model uses word-level tokenization for next-token prediction, all lowercase, where each token represents a complete word. I implemented a custom PyTorch `Dataset` class that tokenizes each story before supplying the resulting tokens to the model through PyTorch's `DataLoader`.
 
 The model architecture is based on a class lecture. Several core modules were adapted directly from the lecture, including the decoder block, causal self-attention, feed-forward network, and positional encoding.
 
