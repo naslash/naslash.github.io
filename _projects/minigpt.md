@@ -11,7 +11,7 @@ In this project, I trained a small GPT-style decoder-only Transformer language m
 ## About the data
 I used the TinyStories dataset (Eldan & Li, 2023), a synthetic dataset of children’s short stories written at a child's reading level. This dataset was chosen because its simpler vocabulary, grammar, and cause-effect relationships make it well suited for training a small language model.
 
-Due to hardware constraints, I trained the model using only the first 50,000 stories from the dataset. While this limited the model's performance, it was sufficient for the model to generate short stories with reasonable coherence given the limited training data and small model size.
+Due to hardware constraints, I trained the model using only the first 50,000 stories from the dataset. While this limited the model's performance, it was sufficient for the model to generate short stories with minimal, yet reasonable, coherence given the limited training data and small model size.
 
 ## Model description
 A small GPT-style decoder-only Transformer language model is trained from scratch to generate children's short stories with as much coherence as possible given the available hardware. The model uses word-level tokenization for next-token prediction, all lowercase, where each token represents a complete word. I implemented a custom PyTorch `Dataset` class that tokenizes each story before supplying the resulting tokens to the model through PyTorch's `DataLoader`.
@@ -40,7 +40,7 @@ Best Model Results:
       <th>Learning Rate</th>
     </tr>
     <tr>
-      <td>16</td>
+      <td>17</td>
       <td>128</td>
       <td>64</td>
       <td>0.1</td>
@@ -219,7 +219,7 @@ Best Model Results:
       <th>Learning Rate</th>
     </tr>
     <tr>
-      <td>90</td>
+      <td>91</td>
       <td>128</td>
       <td>128</td>
       <td>64</td>
